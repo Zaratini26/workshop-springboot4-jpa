@@ -11,8 +11,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class UserResource {
 
     @GetMapping
-    public ResponseEntity<User> findAll() {
-        User u = new User(1L, "Maria", "maria@gmail.com", "912345678", "123456780");
+        public ResponseEntity<User> findAll() {User u = new User(1L, "Maria", "maria@gmail.com", "912345678", "123456780");
         return ResponseEntity.ok().body(u);
     }
 }
